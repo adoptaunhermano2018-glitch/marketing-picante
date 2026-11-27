@@ -1,0 +1,11 @@
+[
+{"id":"ht1","pilar":"Hot takes","titulo":"Los seguidores no importan, las ventas sí","resumen":"Una cuenta pequeña con una oferta clara vende más que una grande sin rumbo.","evidencia":"Compara tus últimos 10 posts: ¿cuáles generaron mensajes, no solo likes?","accion":"Mide mensajes y clics por publicación durante dos semanas."},
+{"id":"ht2","pilar":"Hot takes","titulo":"Publicar todos los días sin estrategia es ruido","resumen":"La constancia sirve cuando cada pieza empuja hacia una oferta.","accion":"Define el siguiente paso que quieres que dé quien te ve."},
+{"id":"c1","pilar":"Casos de marcas","titulo":"Cómo analizar una campaña viral en 30 segundos","resumen":"Responde tres preguntas: qué hizo, qué esperaba la gente y qué resultado de negocio tuvo.","accion":"Elige una campaña reciente de tu sector y aplícale las tres preguntas. Cita siempre la fuente."},
+{"id":"e1","pilar":"Errores comunes","titulo":"5 errores en la bio de Instagram","resumen":"Nombre sin palabra clave, promesa vaga, sin prueba, varios enlaces sin jerarquía y sin acción.","accion":"Pasa tu bio por el checklist de Herramientas."},
+{"id":"e2","pilar":"Errores comunes","titulo":"Vender sin una oferta clara","resumen":"Si no se entiende qué compras y para quién es en 10 segundos, el contenido no alcanza.","accion":"Escribe tu oferta en una frase y pruébala con 3 personas."},
+{"id":"t1","pilar":"Tendencias","titulo":"Cómo seguir cambios de Meta Ads sin enloquecer","resumen":"Revisa una vez al mes la documentación oficial y prueba un cambio a la vez.","accion":"Anota fecha, cambio y resultado. Edita esta pieza cada mes."},
+{"id":"h1","pilar":"Historias reales","titulo":"De 0 a primeras ventas (plantilla)","resumen":"Estructura: punto de partida, lo que intentaste, lo que salió mal, lo que cambió y el resultado real.","accion":"Sustituye esta plantilla por un caso verificable tuyo o de un cliente con permiso."},
+{"id":"d1","pilar":"Debates","titulo":"¿Anuncios pagados u orgánico para empezar?","resumen":"Elige y cuéntanos por qué en los comentarios de la red.","opciones":["Anuncios pagados","Orgánico","Una mezcla según el presupuesto"]},
+{"id":"d2","pilar":"Debates","titulo":"¿Cuántos seguidores necesitas para vender?","resumen":"Tu voto se guarda solo en este navegador.","opciones":["Miles","Unos cientos bastan","Depende de la oferta"]}
+]

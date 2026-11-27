@@ -1,0 +1,37 @@
+[
+{"id":"bio","nombre":"Checklist de bio de Instagram","intro":"Marca lo que tu bio ya cumple.",
+ "items":[
+  {"t":"Dice en una línea a quién ayudas","peso":2},
+  {"t":"Dice qué resultado concreto ofreces (sin exagerar)","peso":2},
+  {"t":"Tiene una prueba: caso, cliente o experiencia real","peso":1},
+  {"t":"Tiene una sola llamada a la acción clara","peso":2},
+  {"t":"El enlace lleva a un lugar donde se puede comprar o escribir","peso":2},
+  {"t":"La foto y el nombre permiten encontrarte al buscar tu tema","peso":1}],
+ "resultados":[
+  {"min":0,"titulo":"Bio en reconstrucción","texto":"Empieza por lo esencial: a quién ayudas y qué ofreces."},
+  {"min":40,"titulo":"Va a medias","texto":"Falta claridad en la acción o en la prueba. Revisa lo que no marcaste."},
+  {"min":75,"titulo":"Bio sólida","texto":"Ahora mide cuántos clics recibe tu enlace y mejora desde ahí."}]},
+{"id":"embudo","nombre":"Diagnóstico de embudo","intro":"Señales de que tu embudo funciona. Marca las que sí cumples.",
+ "items":[
+  {"t":"Sé de dónde llegan mis prospectos","peso":2},
+  {"t":"Mi oferta se entiende en menos de 10 segundos","peso":2},
+  {"t":"Hay un paso claro entre ver el contenido y comprar o escribir","peso":2},
+  {"t":"Doy seguimiento a quien pregunta, no solo publico","peso":2},
+  {"t":"Mido clics o mensajes, no solo “me gusta”","peso":1},
+  {"t":"Sé cuántos prospectos necesito para cerrar una venta","peso":1}],
+ "resultados":[
+  {"min":0,"titulo":"Tu embudo tiene fugas","texto":"Antes de publicar más, define la oferta y el siguiente paso para el cliente."},
+  {"min":40,"titulo":"Funciona a ratos","texto":"Hay base, pero falta seguimiento o medición. Ahí está tu mejora más rápida."},
+  {"min":75,"titulo":"Embudo con rumbo","texto":"Optimiza una cosa a la vez y compara resultados."}]},
+{"id":"post","nombre":"Checklist de un post que vende","intro":"Revisa tu borrador antes de publicar.",
+ "items":[
+  {"t":"El gancho funciona en los primeros 2 segundos o la primera línea","peso":2},
+  {"t":"Resuelve un solo problema","peso":2},
+  {"t":"Incluye un caso, ejemplo o dato real","peso":2},
+  {"t":"Termina con una pregunta o acción concreta","peso":2},
+  {"t":"No promete resultados que no puedes respaldar","peso":2}],
+ "resultados":[
+  {"min":0,"titulo":"Aún no está listo","texto":"Reescribe el gancho y quédate con una sola idea."},
+  {"min":50,"titulo":"Casi listo","texto":"Añade evidencia y una acción clara."},
+  {"min":90,"titulo":"Publícalo","texto":"Responde los primeros comentarios en los primeros 30 a 60 minutos y pregunta el porqué."}]}
+]

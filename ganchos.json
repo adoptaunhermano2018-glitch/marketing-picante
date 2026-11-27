@@ -1,0 +1,10 @@
+{"numeros":["3","5","7"],
+"plantillas":[
+"Casi todos se equivocan con {tema}. Esto es lo que nadie te dice.",
+"Si haces esto con {tema}, estás perdiendo clientes.",
+"{numero} errores con {tema} que veo todos los días.",
+"Opinión impopular: {tema} no funciona como te lo contaron.",
+"Esta campaña falló por una razón simple, y tiene que ver con {tema}.",
+"Antes de gastar un peso más en {tema}, mira esto.",
+"Mito: {tema} es complicado. Realidad: depende de un solo paso."
+]}
